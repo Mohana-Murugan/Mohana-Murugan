@@ -94,24 +94,6 @@ I am passionate about transforming research-driven ideas into reliable, scalable
 
 **Stack:** LangGraph, LangChain, Qdrant, PostgreSQL, pgvector, Django REST, LangSmith
 
-### 🏥 Healthcare News Intelligence Agent
-
-- Built an AI-powered healthcare news monitoring and retrieval system.
-- Implemented web crawling, automated scheduling and persistent job management.
-- Developed RAG-based retrieval over healthcare news and documents.
-- Enabled natural language control of scraping and retrieval workflows.
-
-**Stack:** Python, FastAPI, LangGraph, PostgreSQL, Qdrant, Playwright
-
-### 📢 AI-Powered Advertising Campaign Builder
-
-- Developed conversational AI agents for advertising campaign creation.
-- Automated campaign objectives, keyword generation, audience targeting and ad copy generation.
-- Integrated advertising APIs and external productivity tools.
-- Implemented structured outputs, validation and evaluation workflows.
-
-**Stack:** LangChain, FastAPI, GPT, Google Ads API, LangSmith
-
 ### 🏠 WhatsApp Property Extraction Agent
 
 - Developed an AI agent to extract structured property information from unstructured messages.
