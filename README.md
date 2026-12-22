@@ -1,112 +1,277 @@
-<h1 align="left">Hi, I'm Mohana Murugan 👋</h1>
 
-<h3 align="left">AI Researcher & Engineer · Affective Computing · Human-Centered AI</h3>
+<h1 align="center">Hi, I'm Mohana Murugan 👋</h1>
 
-<img src="https://github.com/Mohana-Murugan/Mohana-Murugan/blob/main/Working%20chart.gif" alt="Animated illustration of a person working with data charts" width="380" align="right">
+<h3 align="center">
+Generative AI Engineer | AI Researcher (PhD) | Agentic AI | Applied ML
+</h3>
 
-I'm an **AI researcher and engineer** who builds machine learning systems that understand and adapt to people. My work sits where **deep learning, computer vision and NLP** meet **human-computer interaction**: recognizing emotion and cognitive state from multimodal signals, and using that understanding to build adaptive, personalized systems for learning, healthcare and human-robot interaction.
+<p align="center">
+Building intelligent, scalable and production-oriented AI systems
+</p>
 
-I care about research that is **rigorous, reproducible and deployable**, from formulating the problem and designing experiments to training models and turning them into working software.
+<p align="center">
+  <a href="mailto:mohanamurukan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mohana-m-84a435231">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://scholar.google.com/citations?user=DTGvo_sAAAAJ">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+  </a>
+  <a href="https://www.researchgate.net/profile/Mohana-Murugan">
+    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white"/>
+  </a>
+  <a href="https://mohana-murugan.github.io/mohanamurugan.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-[![Email](https://img.shields.io/badge/Email-mohanamurukan%40gmail.com-red?logo=gmail&logoColor=white)](mailto:mohanamurukan@gmail.com)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Mohana%20Murugan-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=DTGvo_sAAAAJ&hl=en&authuser=1)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Mohana%20Murugan-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mohana-Murugan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohana%20Murugan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohana-m-84a435231)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-black?logo=githubpages&logoColor=white)](https://mohana-murugan.github.io/mohanamurugan.github.io/)
+---
 
-> 🔎 **Open to:** fully funded **PhD positions** and **AI / ML Engineer** roles in human-centered AI, multimodal learning and applied deep learning.
+## 👩‍💻 About Me
+
+<img src="https://raw.githubusercontent.com/Mohana-Murugan/Mohana-Murugan/main/Working%20chart.gif" alt="Working with data and AI" width="340" align="right"/>
+
+I am a **Generative AI Engineer and AI Researcher with a PhD in Computer Science**, combining academic research expertise with hands-on industry experience in designing and developing end-to-end AI applications.
+
+My expertise spans **Agentic AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Multimodal AI, Computer Vision and Natural Language Processing**.
+
+I am passionate about transforming research-driven ideas into reliable, scalable and deployable AI solutions that solve real-world business problems.
+
+- 💼 Currently working as a **Generative AI Engineer at Applogic**
+- 🎓 PhD in Computer Science
+- 🤖 Building autonomous agents and multi-agent workflows
+- 🧠 Developing context-aware RAG and LLM applications
+- 🔍 Working on AI evaluation, observability and guardrails
+- ☁️ Expanding expertise in AWS, Azure and AI solution architecture
+- 📚 Published research in Springer, IEEE and other academic venues
+- 🎯 Interested in production-grade AI engineering and system design
 
 <br clear="right"/>
+
+> Open to opportunities in Generative AI Engineering, AI/ML Engineering, Agentic AI and AI Solution Engineering.
+
+---
+
+## 🚀 Core Expertise
+
+| Domain | Expertise |
+|---|---|
+| Generative AI | LLM applications, prompt engineering, structured outputs, tool calling |
+| Agentic AI | AI agents, multi-agent systems, orchestration, planning and memory |
+| RAG | Semantic search, vector databases, retrieval optimization, metadata filtering |
+| AI Integration | Model Context Protocol (MCP), external APIs and tool integrations |
+| Multimodal AI | Vision-language models, OCR, document intelligence and image understanding |
+| Computer Vision | Object detection, image segmentation, YOLO, OpenCV |
+| Model Fine-Tuning | Supervised fine-tuning, BERT, LoRA, PEFT |
+| AI Evaluation | Faithfulness, correctness, hallucination detection and LLM-as-a-Judge |
+| AI Security | Prompt injection mitigation, PII protection and guardrails |
+| Backend Engineering | Python, FastAPI, Django REST, Pydantic |
+| Cloud & MLOps | AWS Bedrock, ECS Fargate, Docker, RDS, cloud deployment |
+
+---
+
+## 🏗️ Industry Project Highlights
+
+### 🗺️ AI-Powered Floor Plan Detection & Incident Mapping
+
+- Developed an AI pipeline for detecting architectural elements from floor plan images.
+- Trained YOLOv8 models using 3,000+ floor plan images.
+- Achieved 98.4% mAP@50 on the evaluation dataset.
+- Integrated OCR and multimodal LLM validation.
+- Generated structured JSON with spatial coordinates for canvas-based visualization.
+
+**Stack:** Python, YOLOv8, OpenCV, PaddleOCR, GPT, FastAPI, LangSmith
+
+### 🤖 Agentic RAG Chat Assistant
+
+- Developed context-aware conversational AI agents with multi-turn memory.
+- Implemented semantic retrieval, metadata filtering and vector search.
+- Integrated input/output guardrails and sensitive data protection.
+- Evaluated retrieval performance and response faithfulness.
+- Integrated speech-to-text and text-to-speech capabilities.
+
+**Stack:** LangGraph, LangChain, Qdrant, PostgreSQL, pgvector, Django REST, LangSmith
+
+### 🏥 Healthcare News Intelligence Agent
+
+- Built an AI-powered healthcare news monitoring and retrieval system.
+- Implemented web crawling, automated scheduling and persistent job management.
+- Developed RAG-based retrieval over healthcare news and documents.
+- Enabled natural language control of scraping and retrieval workflows.
+
+**Stack:** Python, FastAPI, LangGraph, PostgreSQL, Qdrant, Playwright
+
+### 📢 AI-Powered Advertising Campaign Builder
+
+- Developed conversational AI agents for advertising campaign creation.
+- Automated campaign objectives, keyword generation, audience targeting and ad copy generation.
+- Integrated advertising APIs and external productivity tools.
+- Implemented structured outputs, validation and evaluation workflows.
+
+**Stack:** LangChain, FastAPI, GPT, Google Ads API, LangSmith
+
+### 🏠 WhatsApp Property Extraction Agent
+
+- Developed an AI agent to extract structured property information from unstructured messages.
+- Integrated MCP tools and schema-based output validation.
+- Achieved 94% field-level extraction accuracy across 500 labeled messages.
+- Used containerized backend services and AWS infrastructure.
+
+**Stack:** Claude, AWS Bedrock, MCP, FastAPI, Docker, ECS Fargate, PostgreSQL
+
+### 🧬 Healthcare Named Entity Recognition
+
+- Developed a healthcare entity recognition pipeline using fine-tuned BERT.
+- Implemented BIO annotation, entity normalization and model evaluation.
+- Achieved 94.2% entity-level F1 score.
+
+**Stack:** Python, BERT, Hugging Face, PyTorch, NLP
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Backend
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Generative AI & Agentic AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge)
+![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-512BD4?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+
+### Large Language Models
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+### Deep Learning & Computer Vision
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge)
+
+### Vector Databases & Data Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FFCA28?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge)
+![Weaviate](https://img.shields.io/badge/Weaviate-00C9A7?style=for-the-badge)
+
+### Cloud, Deployment & AI Observability
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge)
+![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-FF9900?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ## 🔬 Research Interests
 
-| Area | Focus |
-|---|---|
-| **Affective Computing** | Emotion and engagement recognition from facial, speech, text and physiological signals |
-| **Brain-Computer Interfaces** | EEG-based signal processing and decoding of cognitive and affective states |
-| **Adaptive Learning** | Learner modelling and personalized, emotion-aware educational systems |
-| **Human-Computer & Human-Robot Interaction** | Socially aware agents that perceive and respond to human behaviour |
-| **Mulsemedia** | Multi-sensory media (beyond audio-visual) and its effect on user experience |
-| **AI for Healthcare** | Clinical decision support and assistive technologies built on ML |
+My academic research focuses on the intersection of artificial intelligence and human-centered computing.
 
-**Research questions I'm drawn to**
-- How can models **fuse heterogeneous modalities** (vision, language, physiological signals) robustly when data is noisy or missing?
-- How do we build affect-aware systems that **generalize across people and settings** instead of overfitting to lab conditions?
-- How can adaptive AI systems stay **transparent, fair and trustworthy** for the people they serve?
+- Generative AI and Agentic AI
+- Multimodal Machine Learning
+- Affective Computing and Facial Emotion Recognition
+- Explainable and Responsible AI
+- Brain-Computer Interfaces
+- Human-Computer and Human-Robot Interaction
+- Adaptive and Intelligent Learning Systems
+- Multisensory Media and AI for Healthcare
 
----
+### 📚 Research Publications
 
-## 🧠 What I Do as an AI Engineer
+My research contributions include publications in Springer, IEEE, Inderscience, IOS Press and World Scientific.
 
-- **Computer vision:** facial expression analysis, image classification, real-time video pipelines with OpenCV
-- **Natural language processing:** text classification, sentiment and emotion analysis, preprocessing pipelines
-- **Deep learning:** designing, training and tuning CNN / RNN / Transformer-based models in PyTorch and TensorFlow/Keras
-- **Classical ML & AutoML:** feature engineering, model selection and evaluation with scikit-learn and Auto-sklearn
-- **Data science:** exploratory analysis, statistical evaluation and clear visualization of experimental results
-- **End to end:** going from dataset → experiment design → model → evaluation → reproducible code
+Explore my research:
+
+- [Google Scholar](https://scholar.google.com/citations?user=DTGvo_sAAAAJ)
+- [ResearchGate](https://www.researchgate.net/profile/Mohana-Murugan)
 
 ---
 
-## 📚 Publications
+## 🌱 Currently Exploring
 
-My peer-reviewed publications are listed on
-[**Google Scholar**](https://scholar.google.com/citations?user=DTGvo_sAAAAJ&hl=en&authuser=1) and
-[**ResearchGate**](https://www.researchgate.net/profile/Mohana-Murugan).
-
-<!--
-Add 3–5 selected papers here, most recent first, e.g.:
-- **Title of Paper.** M. Murugan, Co-Author. *Venue*, Year. [[Paper]](link) [[Code]](link)
--->
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
-
-**Deep Learning & ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![Auto-sklearn](https://img.shields.io/badge/Auto--sklearn-555555)
-
-**Computer Vision & NLP**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?logo=spacy&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B)
-![TextBlob](https://img.shields.io/badge/TextBlob-555555)
-
-**Data & Visualization**
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
-
-**Tools & Web**
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+- Production-grade AI agent architecture
+- AI solution architecture and distributed systems
+- Microsoft Azure AI Foundry and cloud AI services
+- AWS AI infrastructure and scalable deployment
+- Kubernetes and CI/CD for AI applications
+- Advanced RAG and agentic retrieval
+- LLM evaluation, optimization and observability
+- AI governance, security and responsible AI
 
 ---
 
-## 📈 GitHub Activity
+## ⚙️ My AI Engineering Approach
 
-[![Mohana's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mohana-Murugan&bg_color=171717&color=f4ecf4&line=5ecf4f&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+```mermaid
+flowchart TD
+    A[Business Problem] --> B[Requirements and Data]
+    B --> C[AI Solution Architecture]
+    C --> D[Model and Agent Development]
+    D --> E[API and Tool Integration]
+    E --> F[Evaluation and Guardrails]
+    F --> G[Cloud Deployment]
+    G --> H[Monitoring and Optimization]
+    H --> D
+```
 
 ---
 
-<p align="center"><i>“Never stop dreaming.”</i> · Always happy to talk research, collaborations and opportunities.</p>
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mohana-Murugan&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohana-Murugan&layout=compact&theme=tokyonight&hide_border=true" width="38%"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mohana-Murugan&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I am interested in collaborating on:
+
+- Production-ready Generative AI applications
+- Autonomous and multi-agent systems
+- Enterprise RAG solutions
+- Multimodal AI and computer vision
+- AI research and applied innovation
+
+📫 **Email:** mohanamurukan@gmail.com
+
+<p align="center">
+  <i>Bridging the gap between AI research and real-world AI engineering.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mohana-Murugan&label=Profile%20Views&color=0078D4&style=flat"/>
+</p>
