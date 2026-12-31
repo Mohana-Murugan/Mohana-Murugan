@@ -103,16 +103,6 @@ I am passionate about transforming research-driven ideas into reliable, scalable
 
 **Stack:** Claude, AWS Bedrock, MCP, FastAPI, Docker, ECS Fargate, PostgreSQL
 
-### 🧬 Healthcare Named Entity Recognition
-
-- Developed a healthcare entity recognition pipeline using fine-tuned BERT.
-- Implemented BIO annotation, entity normalization and model evaluation.
-- Achieved 94.2% entity-level F1 score.
-
-**Stack:** Python, BERT, Hugging Face, PyTorch, NLP
-
----
-
 ## 🛠️ Technical Skills
 
 ### Programming & Backend
